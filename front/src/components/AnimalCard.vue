@@ -13,7 +13,7 @@ const until = computed(() => props.animal.reservedUntil
 </script>
 
 <template>
-  <div class="card pt-card" :style="{ left: animal.sx + 'px', top: animal.sy + 'px' }" role="status">
+  <div class="card pt-card" :class="{ below: animal.below }" role="status">
     <div class="pt-cluster head">
       <h3 class="pt-h3">{{ animal.name }}</h3>
       <span class="pt-badge" :class="animal.status === 'available' ? 'pt-badge--green' : 'pt-badge--sun'">
@@ -39,7 +39,14 @@ const until = computed(() => props.animal.reservedUntil
 <style scoped>
 .card {
   position: absolute;
-  transform: translate(-50%, -100%);
+  left: 0;
+  bottom: 0;
+  translate: -50% 0;
+  transform-origin: 50% 100%;
+}
+.card.below {
+  bottom: auto;
+  top: 0;
   width: 260px;
   pointer-events: auto;
   border: 2px solid var(--pt-green);

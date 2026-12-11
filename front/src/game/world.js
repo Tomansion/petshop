@@ -155,11 +155,11 @@ export class World {
       piece(f.sw - c, c, c, h / S, s.w - cw, y, cw, h)
     }
     // sign
-    const sw = 260, sh = 46, sx = ox + s.w / 2 - sw / 2, sy = oy - 30
+    const sw = 150, sh = 26, sx = ox + s.w / 2 - sw / 2, sy = oy - 16
     ctx.fillStyle = colors.green
-    ctx.beginPath(); ctx.roundRect(sx, sy, sw, sh, 10); ctx.fill()
+    ctx.beginPath(); ctx.roundRect(sx, sy, sw, sh, 6); ctx.fill()
     ctx.fillStyle = colors.paper
-    ctx.font = `700 24px ${colors.display}`
+    ctx.font = `700 14px ${colors.display}`
     ctx.textAlign = 'center'; ctx.textBaseline = 'middle'
     ctx.fillText('Boutique Pattoune', sx + sw / 2, sy + sh / 2 + 1)
   }
