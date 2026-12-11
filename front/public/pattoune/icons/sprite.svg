@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+<!-- Pattoune sprite. UI icons (24px, styled by .pt-icon): search, heart, bag, close, plus, minus, check, user, menu, chevron-left, chevron-right, chevron-down, arrow-right, info, alert, truck, mail, filter.
+     Illustrations (own colours): dog, cat, rabbit, bird, fish, rodent, flower. paw uses currentColor. -->
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="M16 16l5 5"/></symbol>
+<symbol id="heart" viewBox="0 0 24 24"><path d="M20.4 4.8a5.5 5.5 0 0 0-7.8 0l-.6.7-.6-.7a5.5 5.5 0 0 0-7.8 7.8L12 21l8.4-8.4a5.5 5.5 0 0 0 0-7.8z"/></symbol>
+<symbol id="bag" viewBox="0 0 24 24"><path d="M5 7h14l1 14H4z"/><path d="M8 8V6a4 4 0 0 1 8 0v2"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+<symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+<symbol id="chevron-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+<symbol id="chevron-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+<symbol id="chevron-down" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></symbol>
+<symbol id="arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.6v.1"/></symbol>
+<symbol id="alert" viewBox="0 0 24 24"><path d="M10.3 4.3L2.6 18a2 2 0 0 0 1.7 3h15.4a2 2 0 0 0 1.7-3L13.7 4.3a2 2 0 0 0-3.4 0z"/><path d="M12 9.5v4M12 17v.1"/></symbol>
+<symbol id="truck" viewBox="0 0 24 24"><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17.5" cy="18" r="2"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M4 7l8 6 8-6"/></symbol>
+<symbol id="filter" viewBox="0 0 24 24"><path d="M4 6h16M7 12h10M10 18h4"/></symbol>
+<symbol id="dog" viewBox="180.613 192.836 84.746 71.039">
+<path fill="#B96932" fill-rule="nonzero" d="M 206.336 211.344 C 189.988 194.336 182.113 204.414 187.566 226.465 C 189.383 235.914 196.648 240.324 203.914 234.023 Z M 239.035 211.344 C 255.988 194.336 263.859 204.414 258.41 226.465 C 256.594 235.914 249.328 240.324 242.062 234.023 Z M 239.035 211.344"/>
+<path fill="none" stroke="#233E2E" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="3" transform="matrix(0.606,0,0,0.63,174.243,186.774)" d="M 53 38.999 C 26.002 12.003 12.997 28 22.003 63 C 25.002 77.999 37.001 84.999 49.001 74.998 M 107.002 38.999 C 135 12.003 147.999 28 139 63 C 136 77.999 124.001 84.999 112.002 74.998"/>
+<path fill="#EFC982" fill-rule="nonzero" stroke="#233E2E" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="3" transform="matrix(0.606,0,0,0.63,174.243,186.774)" d="M 42.001 53.998 C 42.001 28.998 58 17 79.998 17 C 102.003 17 118.001 28.998 118.001 53.998 L 118.001 81.998 C 118.001 108.002 100.003 119.002 79.998 119.002 C 60 119.002 42.001 108.002 42.001 81.998 Z M 42.001 53.998"/>
+<path fill="none" stroke="#233E2E" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="3" transform="matrix(0.606,0,0,0.63,174.243,186.774)" d="M 52 91.001 C 66.999 102.001 91.997 102.001 108.002 91.001"/>
+<path fill="#233E2E" fill-rule="nonzero" d="M 214.812 228.355 C 214.812 230.094 213.73 231.504 212.391 231.504 C 211.055 231.504 209.969 230.094 209.969 228.355 C 209.969 226.613 211.055 225.203 212.391 225.203 C 213.73 225.203 214.812 226.613 214.812 228.355"/>
+<path fill="#233E2E" fill-rule="nonzero" d="M 235.402 228.355 C 235.402 230.094 234.316 231.504 232.98 231.504 C 231.641 231.504 230.555 230.094 230.555 228.355 C 230.555 226.613 231.641 225.203 232.98 225.203 C 234.316 225.203 235.402 226.613 235.402 228.355"/>
+<path fill="#233E2E" fill-rule="nonzero" d="M 216.629 237.176 C 220.668 233.816 224.703 233.816 228.738 237.176 L 222.684 243.477 Z M 216.629 237.176"/>
+<path fill="#EF7C74" fill-rule="nonzero" d="M 219.051 248.516 L 219.051 254.816 C 219.051 262.375 227.527 262.375 227.527 254.816 L 227.527 248.516 Z M 219.051 248.516"/>
+<path fill="none" stroke="#233E2E" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="2" transform="matrix(0.606,0,0,0.63,174.243,186.774)" d="M 73.999 98.001 L 73.999 108.002 C 73.999 120 87.997 120 87.997 108.002 L 87.997 98.001"/>
+</symbol>
+<symbol id="cat" viewBox="438.941 195.984 76.871 67.891">
+<path fill="#E99B54" fill-rule="nonzero" stroke="#233E2E" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="3" transform="matrix(0.606,0,0,0.63,428.935,186.774)" d="M 39 60 L 41 17 L 75.997 41.002 L 85.003 41.002 L 119 17 L 121 60.998 C 140.999 103.997 118.001 120 78.997 120 C 38.001 120 19.002 101.002 39 60 Z M 39 60"/>
+<path fill="#EDBBB3" fill-rule="nonzero" d="M 458.605 214.496 L 459.211 206.305 L 466.477 214.496 Z M 488.883 214.496 L 496.148 206.305 L 496.754 214.496 Z M 488.883 214.496"/>
+<path fill="none" stroke="#233E2E" stroke-linecap="round" stroke-linejoin="miter" stroke-width="4" transform="matrix(0.606,0,0,0.63,428.935,186.774)" d="M 60.999 69.002 L 68.998 71.997 M 93.003 69.002 L 85.003 71.997"/>
+<path fill="#233E2E" fill-rule="nonzero" d="M 473.742 239.695 L 477.98 243.477 L 482.223 239.695 Z M 473.742 239.695"/>
+<path fill="none" stroke="#233E2E" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2.5" transform="matrix(0.606,0,0,0.63,428.935,186.774)" d="M 80.997 90.003 L 80.997 95.999 M 70.998 95.999 C 77.668 101.331 84.332 101.331 91.003 95.999 M 37.001 81 L 57.999 84.999 M 37.001 92.998 L 57.999 91.001 M 105.002 84.999 L 126 81 M 105.002 91.001 L 126 92.998"/>
+<path fill="none" stroke="#B96432" stroke-linecap="round" stroke-linejoin="miter" stroke-width="6" transform="matrix(0.606,0,0,0.63,428.935,186.774)" d="M 71.998 42.998 L 73.998 55.002 M 88.003 42.998 L 86.003 55.002"/>
+</symbol>
+<symbol id="rabbit" viewBox="691.211 173.305 78.688 90.57">
+<path fill="#E9DDCE" fill-rule="nonzero" d="M 719.957 228.355 C 692.711 184.883 718.746 174.805 726.617 220.793 Z M 738.73 223.316 C 744.785 174.805 768.398 182.992 750.84 232.133 Z M 738.73 223.316"/>
+<path fill="none" stroke="#233E2E" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="3" transform="matrix(0.606,0,0,0.63,683.627,186.774)" d="M 59.998 66.001 C 15.001 -3.002 57.998 -18.999 70.997 53.998 M 91.002 58.003 C 101.001 -18.999 139.998 -6.003 111 71.997"/>
+<path fill="none" stroke="#E9A1A1" stroke-linecap="round" stroke-linejoin="miter" stroke-width="8" transform="matrix(0.606,0,0,0.63,683.627,186.774)" d="M 57.998 31.001 L 64.997 51.003 M 104.001 30.002 L 97.001 52.999"/>
+<path fill="#F7EEE2" fill-rule="nonzero" stroke="#233E2E" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="3" transform="matrix(0.606,0,0,0.63,683.627,186.774)" d="M 122.999 87.002 C 122.999 105.225 104.194 120 81.003 120 C 57.804 120 39 105.225 39 87.002 C 39 68.773 57.804 53.998 81.003 53.998 C 104.194 53.998 122.999 68.773 122.999 87.002"/>
+<path fill="#233E2E" fill-rule="nonzero" d="M 725.406 237.805 C 725.406 239.195 724.324 240.324 722.984 240.324 C 721.648 240.324 720.562 239.195 720.562 237.805 C 720.562 236.414 721.648 235.285 722.984 235.285 C 724.324 235.285 725.406 236.414 725.406 237.805"/>
+<path fill="#233E2E" fill-rule="nonzero" d="M 745.391 237.805 C 745.391 239.195 744.305 240.324 742.969 240.324 C 741.629 240.324 740.547 239.195 740.547 237.805 C 740.547 236.414 741.629 235.285 742.969 235.285 C 744.305 235.285 745.391 236.414 745.391 237.805"/>
+<path fill="#C7827E" fill-rule="nonzero" d="M 729.648 245.996 L 733.281 249.145 L 736.914 245.996 Z M 729.648 245.996"/>
+<path fill="none" stroke="#233E2E" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="2" transform="matrix(0.606,0,0,0.63,683.627,186.774)" d="M 82.003 99.998 L 82.003 106.998 M 69.997 101.002 L 44.999 98.001 M 95.002 101.002 L 119.999 98.001"/>
+</symbol>
+<symbol id="bird" viewBox="192.121 365.734 67.789 72.93">
+<path fill="#7BAB83" fill-rule="nonzero" d="M 200.281 420.785 L 193.621 434.645 L 212.996 430.234 Z M 217.234 380.461 C 195.438 391.805 197.254 427.082 217.84 430.863 C 245.695 435.902 258.41 408.812 243.273 399.992 C 237.824 396.844 239.035 383.613 225.711 381.723 Z M 217.234 380.461"/>
+<path fill="none" stroke="#233E2E" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="3" transform="matrix(0.606,0,0,0.63,174.243,361.563)" d="M 43.001 94.003 L 32.002 116.002 L 63.999 109.001 M 70.999 29.997 C 35.002 48.003 38.001 103.998 71.999 110 C 118.001 117.998 139 74.999 114.002 60.999 C 105.002 56.001 107.002 35.001 84.998 32"/>
+<path fill="#D5E59D" fill-rule="nonzero" d="M 222.684 404.402 C 244.484 396.215 242.668 427.715 225.105 425.195 Z M 222.684 404.402"/>
+<path fill="none" stroke="#233E2E" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="3" transform="matrix(0.606,0,0,0.63,174.243,361.563)" d="M 79.998 67.999 C 116.002 55.003 113.002 105.002 83.998 101.003"/>
+<path fill="#ED9653" fill-rule="nonzero" stroke="#233E2E" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="2" transform="matrix(0.606,0,0,0.63,174.243,361.563)" d="M 113.002 49.001 L 131 60 L 113.002 67.999 Z M 113.002 49.001"/>
+<path fill="#233E2E" fill-rule="nonzero" d="M 237.219 391.805 C 237.219 393.195 236.133 394.324 234.797 394.324 C 233.457 394.324 232.375 393.195 232.375 391.805 C 232.375 390.41 233.457 389.281 234.797 389.281 C 236.133 389.281 237.219 390.41 237.219 391.805"/>
+<path fill="none" stroke="#233E2E" stroke-linecap="round" stroke-linejoin="miter" stroke-width="3" transform="matrix(0.606,0,0,0.63,174.243,361.563)" d="M 71.999 110 L 69.999 120.001 M 87.997 110 L 89.997 120.001 M 69.999 31.001 C 63.999 17.664 64.335 10.336 70.999 9.003 M 79.998 32 C 79.334 17.999 82.998 11.334 90.997 11.997"/>
+</symbol>
+<symbol id="fish" viewBox="433.492 373.293 78.687 71.672">
+<path fill="#EC9860" fill-rule="nonzero" stroke="#233E2E" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="3" transform="matrix(0.606,0,0,0.63,428.935,361.563)" d="M 103.002 62.003 L 134.999 35.001 L 134.999 95.999 L 103.002 71.998 C 62.999 130.002 10.003 78.998 23.002 63.001 C 44 32 72.998 25.998 103.002 62.003 Z M 103.002 62.003"/>
+<path fill="#E8B052" fill-rule="nonzero" d="M 465.871 388.023 L 476.164 376.055 L 482.223 390.543 Z M 466.477 417.004 L 476.77 429.602 L 482.828 417.004 Z M 466.477 417.004"/>
+<path fill="none" stroke="#233E2E" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="3" transform="matrix(0.606,0,0,0.63,428.935,361.563)" d="M 60.999 42.001 L 77.997 23.003 L 88.003 46 M 61.999 88.001 L 78.997 107.997 L 89.003 88.001"/>
+<path fill="none" stroke="#233E2E" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="3" transform="matrix(0.606,0,0,0.63,428.935,361.563)" d="M 81.997 48.003 C 71.998 60.664 71.998 73.666 81.997 87.003"/>
+<path fill="#233E2E" fill-rule="nonzero" d="M 457.395 399.992 C 457.395 401.387 456.309 402.512 454.973 402.512 C 453.637 402.512 452.551 401.387 452.551 399.992 C 452.551 398.602 453.637 397.473 454.973 397.473 C 456.309 397.473 457.395 398.602 457.395 399.992"/>
+<path fill="none" stroke="#86ABB3" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="2" transform="matrix(0.606,0,0,0.63,428.935,361.563)" d="M 33.001 27.002 C 33.001 30.313 30.311 32.998 27.001 32.998 C 23.686 32.998 21.002 30.313 21.002 27.002 C 21.002 23.685 23.686 21 27.001 21 C 30.311 21 33.001 23.685 33.001 27.002"/>
+<path fill="none" stroke="#86ABB3" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="2" transform="matrix(0.606,0,0,0.63,428.935,361.563)" d="M 17.002 42.999 C 17.002 44.654 15.654 46 14.002 46 C 12.345 46 11.003 44.654 11.003 42.999 C 11.003 41.344 12.345 39.998 14.002 39.998 C 15.654 39.998 17.002 41.344 17.002 42.999"/>
+</symbol>
+<symbol id="rodent" viewBox="690.605 372.031 85.953 74.191">
+<path fill="#BD8A61" fill-rule="nonzero" stroke="#233E2E" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="3" transform="matrix(0.606,0,0,0.63,683.627,361.563)" d="M 67.997 39 C 67.997 50.049 59.043 59.002 47.999 59.002 C 36.955 59.002 28 50.049 28 39 C 28 27.957 36.955 18.998 47.999 18.998 C 59.043 18.998 67.997 27.957 67.997 39"/>
+<path fill="#BD8A61" fill-rule="nonzero" stroke="#233E2E" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="3" transform="matrix(0.606,0,0,0.63,683.627,361.563)" d="M 130.999 39 C 130.999 50.049 122.044 59.002 111 59.002 C 99.956 59.002 91.002 50.049 91.002 39 C 91.002 27.957 99.956 18.998 111 18.998 C 122.044 18.998 130.999 27.957 130.999 39"/>
+<path fill="#ECB5AA" fill-rule="nonzero" d="M 719.352 386.133 C 719.352 389.961 716.371 393.062 712.691 393.062 C 709.012 393.062 706.031 389.961 706.031 386.133 C 706.031 382.305 709.012 379.203 712.691 379.203 C 716.371 379.203 719.352 382.305 719.352 386.133"/>
+<path fill="#ECB5AA" fill-rule="nonzero" d="M 757.5 386.133 C 757.5 389.961 754.52 393.062 750.84 393.062 C 747.16 393.062 744.18 389.961 744.18 386.133 C 744.18 382.305 747.16 379.203 750.84 379.203 C 754.52 379.203 757.5 382.305 757.5 386.133"/>
+<path fill="#D6A77A" fill-rule="nonzero" stroke="#233E2E" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="3" transform="matrix(0.606,0,0,0.63,683.627,361.563)" d="M 39 67 C 39 25.998 119.999 25.998 119.999 67 C 150.997 127.999 14.002 131.998 39 67 Z M 39 67"/>
+<path fill="#FCF0DC" fill-rule="nonzero" d="M 754.473 419.523 C 754.473 428.223 744.715 435.273 732.676 435.273 C 720.637 435.273 710.875 428.223 710.875 419.523 C 710.875 410.824 720.637 403.773 732.676 403.773 C 744.715 403.773 754.473 410.824 754.473 419.523"/>
+<path fill="#233E2E" fill-rule="nonzero" d="M 721.773 405.664 C 721.773 407.055 720.691 408.184 719.352 408.184 C 718.016 408.184 716.93 407.055 716.93 405.664 C 716.93 404.27 718.016 403.145 719.352 403.145 C 720.691 403.145 721.773 404.27 721.773 405.664"/>
+<path fill="#233E2E" fill-rule="nonzero" d="M 747.812 405.664 C 747.812 407.055 746.727 408.184 745.391 408.184 C 744.051 408.184 742.969 407.055 742.969 405.664 C 742.969 404.27 744.051 403.145 745.391 403.145 C 746.727 403.145 747.812 404.27 747.812 405.664"/>
+<path fill="#BB716E" fill-rule="nonzero" d="M 729.043 415.113 L 732.676 418.262 L 736.309 415.113 Z M 729.043 415.113"/>
+<path fill="none" stroke="#233E2E" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="2" transform="matrix(0.606,0,0,0.63,683.627,361.563)" d="M 81.003 89.997 L 81.003 96.998 M 74.003 96.998 L 88.002 96.998"/>
+<path fill="#FFFFFF" fill-rule="nonzero" stroke="#233E2E" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="2" transform="matrix(0.606,0,0,0.63,683.627,361.563)" d="M 74.003 98.002 L 88.002 98.002 L 88.002 109.001 L 74.003 109.001 Z M 74.003 98.002"/>
+</symbol>
+<symbol id="paw" viewBox="86.172 222.059 49.934 45.039">
+<path fill="currentColor" fill-rule="nonzero" d="M 127.098 247.637 C 129.504 253.305 125.547 260.406 118.258 263.504 C 110.969 266.598 103.109 264.508 100.703 258.84 C 98.297 253.172 102.254 246.066 109.543 242.973 C 116.832 239.879 124.691 241.965 127.098 247.637"/>
+<path fill="currentColor" fill-rule="nonzero" d="M 98.109 239.914 C 100.93 242.938 101.391 247.094 99.141 249.191 C 96.887 251.293 92.773 250.543 89.953 247.52 C 87.133 244.496 86.672 240.34 88.926 238.242 C 91.18 236.141 95.289 236.891 98.109 239.914"/>
+<path fill="currentColor" fill-rule="nonzero" d="M 108.645 230.754 C 110.262 234.559 109.273 238.621 106.438 239.824 C 103.602 241.027 99.996 238.914 98.379 235.109 C 96.762 231.305 97.75 227.242 100.586 226.039 C 103.422 224.836 107.027 226.945 108.645 230.754"/>
+<path fill="currentColor" fill-rule="nonzero" d="M 122.367 229.902 C 122.582 234.035 120.266 237.512 117.188 237.672 C 114.113 237.832 111.445 234.617 111.23 230.488 C 111.012 226.359 113.332 222.879 116.406 222.719 C 119.48 222.559 122.148 225.773 122.367 229.902"/>
+<path fill="currentColor" fill-rule="nonzero" d="M 134.559 238.879 C 133.512 242.789 130.387 245.348 127.582 244.598 C 124.777 243.844 123.355 240.066 124.402 236.156 C 125.449 232.246 128.57 229.688 131.375 230.438 C 134.18 231.191 135.605 234.969 134.559 238.879"/>
+</symbol>
+<symbol id="flower" viewBox="382.609 499.656 39.676 37.754">
+<path fill="#EF653C" fill-rule="nonzero" d="M 401.969 510.062 C 395.574 500.156 389.504 508.465 394.297 514.539 C 383.109 515.176 385.988 525.086 395.258 523.488 C 390.141 533.074 400.051 536.91 403.246 527.32 C 410.277 536.91 418.906 528.922 410.918 522.848 C 421.785 519.652 416.672 509.742 409 513.578 C 410.277 503.352 400.371 500.156 401.969 510.062 Z M 401.969 510.062"/>
+<path fill="#F5CB5B" fill-rule="nonzero" d="M 406.121 518.691 C 406.121 520.812 404.406 522.527 402.289 522.527 C 400.168 522.527 398.453 520.812 398.453 518.691 C 398.453 516.574 400.168 514.855 402.289 514.855 C 404.406 514.855 406.121 516.574 406.121 518.691"/>
+</symbol>
+</svg>

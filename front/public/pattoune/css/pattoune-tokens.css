@@ -1,0 +1,90 @@
+/* Pattoune — design tokens (charte graphique v1.0, déc. 2026).
+   Source unique des valeurs : tools/gen_tailwind.py en dérive les fichiers Tailwind. */
+:root {
+  /* Palette principale */
+  --pt-green: #204E3A;          /* Vert sapin : structure, navigation, titres, fonds sombres */
+  --pt-green-hover: #173B2B;
+  --pt-orange: #EF653C;         /* Orange Pattoune : accent ponctuel, empreinte, grands textes */
+  --pt-action: #BE4528;         /* Orange assombri : fonds d'action avec texte blanc (5,16:1) */
+  --pt-action-hover: #A33A21;
+  --pt-paper: #FFFCF6;          /* Crème papier : fond général */
+  --pt-ink: #203B2E;            /* Encre : texte courant (11,88:1) */
+  --pt-sage: #6D766D;           /* Sauge grisée : texte secondaire, uniquement sur crème/blanc */
+  --pt-sun: #F4CD69;            /* Jaune soleil : illustration et accents */
+  --pt-line: #E4E6DC;           /* Neutre de séparation */
+  --pt-white: #FFFFFF;
+
+  /* Fonds complémentaires */
+  --pt-band: #E6ECD9;           /* Bandeau de marque */
+  --pt-newsletter: #F3E7D5;     /* Newsletter */
+  --pt-surface: #F3EADC;        /* Fond média produit */
+  --pt-field: #F1F1E9;          /* Fond des champs */
+
+  /* Univers animaux (fonds pastel, jamais pour porter une information) */
+  --pt-dog: #E8EDDC;
+  --pt-cat: #EAE5F2;
+  --pt-rabbit: #F8E9DA;
+  --pt-bird: #F7EFCE;
+  --pt-fish: #E2EDEF;
+  --pt-rodent: #F2E1DF;
+
+  /* Rôles sémantiques */
+  --pt-bg: var(--pt-paper);
+  --pt-text: var(--pt-ink);
+  --pt-text-muted: var(--pt-sage);
+  --pt-heading: var(--pt-green);
+  --pt-accent: var(--pt-orange);
+  --pt-accent-text: var(--pt-action); /* orange pour petits textes */
+  --pt-focus: var(--pt-action);
+
+  /* Typographies */
+  --pt-font-display: "Outfit", "Trebuchet MS", system-ui, sans-serif;
+  --pt-font-body: "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --pt-font-accent: Georgia, "Times New Roman", serif;
+  --pt-text-display: clamp(50px, 5.25vw, 82px);
+  --pt-text-h2: 33px;
+  --pt-text-h3: 22px;
+  --pt-text-product: 18px;
+  --pt-text-lead: 18px;
+  --pt-text-body: 16px;
+  --pt-text-control: 14px;
+  --pt-text-meta: 13px;
+  --pt-text-min: 12px;
+
+  /* Formes */
+  --pt-radius-card: 14px;       /* carte produit */
+  --pt-radius-tile: 16px;       /* catégorie / univers */
+  --pt-radius-lg: 24px;         /* grands médias */
+  --pt-radius-btn: 40px;        /* bouton */
+  --pt-radius-field: 30px;      /* champ */
+  --pt-icon-size: 24px;
+  --pt-icon-stroke: 1.6;
+  --pt-touch: 44px;             /* zone tactile minimale */
+  --pt-shadow: 0 10px 30px rgba(32, 59, 46, 0.10);
+
+  /* Espacements */
+  --pt-space-1: 4px;
+  --pt-space-2: 8px;
+  --pt-space-3: 12px;
+  --pt-space-4: 16px;
+  --pt-space-5: 24px;
+  --pt-space-6: 32px;
+  --pt-space-7: 48px;
+  --pt-space-8: 72px;
+
+  /* Mise en page */
+  --pt-maxw: 1480px;
+  --pt-gutter: 5.5%;
+  --pt-section: 72px;
+}
+
+@media (max-width: 760px) {
+  :root {
+    --pt-text-display: clamp(46px, 10.8vw, 72px);
+    --pt-text-h2: 26px;
+    --pt-text-h3: 20px;
+    --pt-text-product: 16px;
+    --pt-gutter: 5%;
+    --pt-section: 48px;
+  }
+}
